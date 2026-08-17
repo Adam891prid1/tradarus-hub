@@ -1,0 +1,9 @@
+# Blueprint для Render — деплой TRADARUS HUB как Static Site (бесплатно).
+# Использование: Render → New → Blueprint → выбрать репозиторий → Apply.
+
+staticSites:
+  - name: tradarus-hub
+    branch: main
+    buildCommand: npm install && npm run build
+    publishPath: dist
+    autoDeploy: true
